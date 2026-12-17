@@ -1,0 +1,244 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the LAPD · THE 213</title>
+  <meta name="description" content="Join the LAPD on THE 213. Requirements, the academy, the hiring process and the application.">
+  <meta name="theme-color" content="#062f7a">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/join.css?v=5">
+</head>
+<body>
+<!--
+  Image placeholders: every <div class="ph" data-ph="..."> is a spot for a screenshot.
+  To use a real one, put an image inside it:  <div class="ph"><img src="assets/img/hero.webp" alt=""></div>
+  Open or close recruiting at the top of assets/js/join.js (HIRING).
+-->
+
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="logo" href="./" aria-label="Join LAPD home">
+        <img src="assets/img/badge.webp" alt="" width="40" height="40">
+        <span class="logo-text"><b>Join the LAPD</b></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="menu" aria-label="Main">
+        <a href="#apply">Apply now!</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#academy">Academy</a>
+        <a href="#process">Hiring process</a>
+        <a href="#faq">FAQs</a>
+        <a class="menu-home" href="https://lapd.the213.org">LAPD home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="ph hero-img" data-ph="Screenshot: a line of officers in front of a cruiser"></div>
+      <div class="hero-text">
+        <p class="hero-kicker">Your badge starts here</p>
+        <h1 data-hiring-title>LAPD is hiring</h1>
+      </div>
+    </section>
+
+    <section class="tiles">
+      <div class="wrap tile-grid">
+        <a class="tile" href="#requirements">
+          <div class="ph" data-ph="Screenshot: officers in formation"><img src="assets/img/swat-officers.webp" alt="Two LAPD SWAT officers next to their truck" loading="lazy"></div>
+          <span class="tile-name">Requirements</span>
+          <span class="tile-hover">What you need before you apply</span>
+        </a>
+        <a class="tile" href="#process">
+          <div class="ph" data-ph="Screenshot: handshake at graduation"></div>
+          <span class="tile-name">Hiring process</span>
+          <span class="tile-hover">Six steps from application to solo patrol</span>
+        </a>
+        <a class="tile" href="#academy">
+          <div class="ph" data-ph="Screenshot: academy classroom"></div>
+          <span class="tile-name">Academy</span>
+          <span class="tile-hover">Where every officer learns the job</span>
+        </a>
+        <a class="tile" href="https://lapd.the213.org/#divisions">
+          <div class="ph" data-ph="Screenshot: Metro unit"><img src="assets/img/metro-flashlight.webp" alt="LAPD officer checking a window with a flashlight" loading="lazy"></div>
+          <span class="tile-name">Divisions</span>
+          <span class="tile-hover">Patrol, traffic, detectives and Metro</span>
+        </a>
+        <a class="tile" href="#faq">
+          <div class="ph" data-ph="Screenshot: training officer talking"></div>
+          <span class="tile-name">FAQs</span>
+          <span class="tile-hover">Short answers to the usual questions</span>
+        </a>
+        <a class="tile" href="#apply">
+          <div class="ph" data-ph="Screenshot: officer getting into a cruiser"></div>
+          <span class="tile-name">Apply now</span>
+          <span class="tile-hover">Takes about ten minutes</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="wrap process-head">
+        <div>
+          <p class="kicker">LAPD police officer</p>
+          <h2>Hiring process</h2>
+        </div>
+        <div class="arrows">
+          <button class="arrow" data-step="-1" aria-label="Previous steps"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="arrow arrow-dark" data-step="1" aria-label="Next steps"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="process-band">
+        <div class="wrap">
+          <div class="steps-view">
+            <ol class="steps">
+              <li class="step"><span class="step-num">01</span><h3>Application</h3><p>Fill in the form on this page. Staff read every one.</p></li>
+              <li class="step"><span class="step-num">02</span><h3>Interview</h3><p>A short voice interview in Discord with a supervisor.</p></li>
+              <li class="step"><span class="step-num">03</span><h3>Academy</h3><p>Classroom sessions on the radio, the law we use and how we work.</p></li>
+              <li class="step"><span class="step-num">04</span><h3>Practical test</h3><p>Run a traffic stop and a felony stop with an instructor watching.</p></li>
+              <li class="step"><span class="step-num">05</span><h3>Field training</h3><p>Patrol shifts next to a field training officer.</p></li>
+              <li class="step"><span class="step-num">06</span><h3>Probation</h3><p>Your first months on solo patrol as a probationary officer.</p></li>
+            </ol>
+          </div>
+          <div class="pager" role="tablist" aria-label="Steps"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split wrap" id="requirements">
+      <div class="ph split-img" data-ph="Screenshot: officer at the station"><img src="assets/img/badge-skyline.webp" alt="LAPD police officer badge with the downtown skyline behind" loading="lazy"></div>
+      <div class="split-text">
+        <p class="kicker">Before you apply</p>
+        <h2>Requirements</h2>
+        <ul class="ticks">
+          <li>You're accepted as a civilian on THE 213</li>
+          <li>A working microphone</li>
+          <li>You know the server rules</li>
+          <li>Time for the academy and a few training shifts</li>
+        </ul>
+        <p>No police roleplay experience needed. The academy teaches you everything.</p>
+      </div>
+    </section>
+
+    <section class="split split-flip wrap" id="academy">
+      <div class="ph split-img" data-ph="Screenshot: academy instructor with recruits"></div>
+      <div class="split-text">
+        <p class="kicker">Training</p>
+        <h2>The academy</h2>
+        <p>Every officer goes through the academy, whatever they did on another server. You learn:</p>
+        <ul class="ticks">
+          <li>Radio use and the codes we use</li>
+          <li>Traffic stops and felony stops</li>
+          <li>Use of force and when to step back</li>
+          <li>Arrests, reports and the penal code</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="apply" id="apply">
+      <div class="wrap apply-in">
+        <div class="apply-head">
+          <p class="kicker">Apply now</p>
+          <h2>LAPD application</h2>
+          <p>Use your Discord username so the bot can message you with the result. You need to be in our Discord.</p>
+        </div>
+
+        <p class="apply-closed" hidden>Applications are closed right now. We announce in our <a href="#" data-discord>Discord</a> when they open again.</p>
+
+        <form class="form" id="lapd-form" novalidate>
+          <fieldset>
+            <legend>About you</legend>
+            <div class="row">
+              <label class="field">Discord username
+                <input name="discord" type="text" maxlength="40" autocomplete="off" placeholder="e.g. marcus.reed" required>
+              </label>
+              <label class="field field-small">Age
+                <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
+              </label>
+            </div>
+            <label class="field">When are you usually online?
+              <input name="availability" type="text" maxlength="200" placeholder="e.g. weekday evenings, most weekends" required>
+            </label>
+            <label class="field">Police roleplay experience (none is fine)
+              <textarea name="experience" rows="3" maxlength="1000" required></textarea>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your officer</legend>
+            <label class="field">Officer name
+              <input name="character" type="text" maxlength="60" placeholder="First and last name" required>
+            </label>
+            <label class="field">Why the LAPD?
+              <textarea name="why" rows="4" minlength="100" maxlength="1500" required></textarea>
+              <small class="count" data-count-for="why"></small>
+            </label>
+            <label class="field">You pull a car over. Before you reach it, the driver gets out and walks toward you. What do you do?
+              <textarea name="scenario" rows="4" maxlength="1000" required></textarea>
+            </label>
+          </fieldset>
+
+          <label class="check">
+            <input name="rules" type="checkbox" required>
+            <span>I've read and will follow the <a href="https://the213.org/rules.html">server rules</a>.</span>
+          </label>
+          <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+
+          <div class="submit">
+            <button class="btn" type="submit">Send application</button>
+            <p class="msg" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq wrap" id="faq">
+      <p class="kicker">FAQs</p>
+      <h2>Questions</h2>
+      <details>
+        <summary>Do I need police roleplay experience?</summary>
+        <p>No. Everyone goes through the academy, so you learn how we do things from the start.</p>
+      </details>
+      <details>
+        <summary>How do I hear back?</summary>
+        <p>Our Discord bot messages you when staff have looked at your application. Keep your DMs open for our server.</p>
+      </details>
+      <details>
+        <summary>I was denied. Can I apply again?</summary>
+        <p>Yes, after 7 days. Read the reason in the bot's message and work on that first.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="logo footer-logo" href="./" aria-label="Join LAPD home">
+        <img src="assets/img/badge.webp" alt="" width="40" height="40">
+        <span class="logo-text"><b>Join the LAPD</b></span>
+      </a>
+      <ul>
+        <li><a href="https://lapd.the213.org">LAPD home</a></li>
+        <li><a href="#apply">Apply now!</a></li>
+        <li><a href="#requirements">Requirements</a></li>
+      </ul>
+      <ul>
+        <li><a href="#academy">Academy</a></li>
+        <li><a href="#process">Hiring process</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://the213.org">THE 213</a></li>
+        <li><a href="#" data-discord>Discord</a></li>
+      </ul>
+    </div>
+    <div class="wrap footer-bottom">© <span data-year>2026</span> THE 213. A roleplay department on a FiveM server. Not affiliated with the real LAPD.</div>
+  </footer>
+
+  <script src="assets/js/join.js?v=5"></script>
+</body>
+</html>
