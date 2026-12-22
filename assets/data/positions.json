@@ -10,5 +10,17 @@
       "Demonstrated leadership and administrative abilities",
       "Appointment by departmental command staff"
     ]
+  },
+  {
+    "id": "patrol-commanding-officer-captain-i",
+    "title": "Patrol Commanding Officer (Captain I)",
+    "unit": "Southwest Area",
+    "description": "The Patrol Commanding Officer exercises command over patrol operations within Southwest Area. This position oversees patrol personnel, watch commanders and field operations. Responsibilities include supervising patrol deployment, monitoring operational performance, implementing crime-reduction priorities and ensuring that patrol operations comply with departmental policies and procedures.",
+    "requirements": [
+      "Extensive patrol and supervisory experience",
+      "Comprehensive knowledge of patrol operations",
+      "Strong leadership and operational management abilities",
+      "Appointment by departmental command staff"
+    ]
   }
 ]
