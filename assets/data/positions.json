@@ -1,0 +1,25 @@
+[
+  {
+    "id": "sergeant",
+    "title": "Sergeant",
+    "unit": "Patrol",
+    "description": "Sergeants run a patrol shift. You brief the officers, respond to serious calls, sign off on reports and help newer officers when they get stuck.",
+    "requirements": [
+      "You finished your probation",
+      "You know our procedures and the penal code well",
+      "You can lead a scene and stay calm on the radio",
+      "You're online often enough to run shifts"
+    ]
+  },
+  {
+    "id": "public-information-officer",
+    "title": "Public Information Officer",
+    "unit": "Media Relations",
+    "description": "The PIO speaks for the department. You write press releases, talk to reporters at scenes and handle questions from the public about LAPD cases.",
+    "requirements": [
+      "You write clear English",
+      "You're comfortable speaking in front of other players",
+      "You know what can and can't be shared about an open case"
+    ]
+  }
+]

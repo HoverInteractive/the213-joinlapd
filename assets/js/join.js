@@ -30,8 +30,8 @@ if (LOCAL) {
 }
 
 // Open or closed
-const form = document.getElementById("lapd-form");
-if (!HIRING) {
+const form = document.getElementById("lapd-form"); // only on the front page
+if (form && !HIRING) {
   document.querySelector("[data-hiring-title]").textContent = "Applications closed";
   document.querySelector(".apply-closed").hidden = false;
   form.hidden = true;
@@ -52,101 +52,108 @@ menu.addEventListener("click", (e) => {
 });
 
 // Hiring process carousel: pages of 3 (2 on tablets, 1 on phones).
-const steps = document.querySelector(".steps");
-const pager = document.querySelector(".pager");
-const prev = document.querySelector("[data-step='-1']");
-const next = document.querySelector("[data-step='1']");
-let page = 0;
-const perPage = () => (innerWidth <= 560 ? 1 : innerWidth <= 900 ? 2 : 3);
-const pages = () => Math.ceil(steps.children.length / perPage());
+if (form) {
+  const steps = document.querySelector(".steps");
+  const pager = document.querySelector(".pager");
+  const prev = document.querySelector("[data-step='-1']");
+  const next = document.querySelector("[data-step='1']");
+  let page = 0;
+  const perPage = () => (innerWidth <= 560 ? 1 : innerWidth <= 900 ? 2 : 3);
+  const pages = () => Math.ceil(steps.children.length / perPage());
 
-function drawPager() {
-  pager.innerHTML = "";
-  for (let n = 0; n < pages(); n++) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.textContent = n + 1;
-    b.setAttribute("role", "tab");
-    b.setAttribute("aria-label", `Steps page ${n + 1}`);
-    b.addEventListener("click", () => go(n));
-    pager.append(b);
+  function drawPager() {
+    pager.innerHTML = "";
+    for (let n = 0; n < pages(); n++) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = n + 1;
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-label", `Steps page ${n + 1}`);
+      b.addEventListener("click", () => go(n));
+      pager.append(b);
+    }
   }
+  function go(n) {
+    page = Math.max(0, Math.min(pages() - 1, n));
+    steps.style.transform = `translateX(-${page * 100}%)`;
+    [...pager.children].forEach((b, i) => b.setAttribute("aria-selected", String(i === page)));
+    prev.disabled = page === 0;
+    next.disabled = page === pages() - 1;
+  }
+  prev.addEventListener("click", () => go(page - 1));
+  next.addEventListener("click", () => go(page + 1));
+  let lastPer = perPage();
+  addEventListener("resize", () => {
+    if (perPage() !== lastPer) { lastPer = perPage(); drawPager(); go(0); }
+  });
+  drawPager();
+  go(0);
 }
-function go(n) {
-  page = Math.max(0, Math.min(pages() - 1, n));
-  steps.style.transform = `translateX(-${page * 100}%)`;
-  [...pager.children].forEach((b, i) => b.setAttribute("aria-selected", String(i === page)));
-  prev.disabled = page === 0;
-  next.disabled = page === pages() - 1;
-}
-prev.addEventListener("click", () => go(page - 1));
-next.addEventListener("click", () => go(page + 1));
-let lastPer = perPage();
-addEventListener("resize", () => {
-  if (perPage() !== lastPer) { lastPer = perPage(); drawPager(); go(0); }
-});
-drawPager();
-go(0);
-
-// "Why the LAPD?" counter
-document.querySelectorAll("[data-count-for]").forEach((out) => {
-  const field = form.elements[out.dataset.countFor];
-  const min = Number(field.minLength) || 0;
-  const draw = () => {
-    out.textContent = `${field.value.length} / ${min} characters minimum`;
-    out.classList.toggle("is-ok", field.value.length >= min);
-  };
-  field.addEventListener("input", draw);
-  draw();
-});
 
 // Sending the application to the Discord bot
 const ERRORS = {
   not_in_server: "We couldn't find that Discord username in our server. Join the Discord first, check the spelling (your username, not your display name) and send it again.",
-  not_civilian: "You need to be accepted as a civilian on THE 213 before you can apply to the LAPD.",
   pending: "You already have an LAPD application waiting for review. You'll hear back on Discord.",
   already_accepted: "You're already in the LAPD.",
   closed: "Applications are closed right now.",
   rate_limited: "Too many attempts. Try again in an hour.",
   length: "One of your answers is too long or too short.",
 };
-const msg = form.querySelector(".msg");
-const say = (text, kind) => { msg.textContent = text; msg.dataset.kind = kind || ""; };
 
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  form.classList.add("was-checked");
-  const bad = [...form.elements].find((el) => el.willValidate && !el.checkValidity());
-  if (bad) {
-    say("Some answers are missing or too short. Check the highlighted fields.", "error");
-    bad.focus();
-    return;
-  }
+// Makes a form work: character counters, checks and sending. extra is sent along, errors adds or replaces messages.
+function applicationForm(form, extra, errors = {}) {
+  const texts = { ...ERRORS, ...errors };
+  form.querySelectorAll("[data-count-for]").forEach((out) => {
+    const field = form.elements[out.dataset.countFor];
+    const min = Number(field.minLength) || 0;
+    const draw = () => {
+      out.textContent = `${field.value.length} / ${min} characters minimum`;
+      out.classList.toggle("is-ok", field.value.length >= min);
+    };
+    field.addEventListener("input", draw);
+    draw();
+  });
 
-  const data = Object.fromEntries(new FormData(form));
-  data.rules = form.elements.rules.checked;
-  data.type = "lapd";
-  const button = form.querySelector(".btn");
-  button.disabled = true;
-  say("Sending…");
-  try {
-    const res = await fetch(APPLY_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(data),
-    });
-    const out = await res.json().catch(() => ({}));
-    if (!res.ok) {
-      say(ERRORS[out.error] || "Something went wrong on our side. Try again in a few minutes.", "error");
-      if (out.error === "not_in_server") form.elements.discord.focus();
+  const msg = form.querySelector(".msg");
+  const say = (text, kind) => { msg.textContent = text; msg.dataset.kind = kind || ""; };
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    form.classList.add("was-checked");
+    const bad = [...form.elements].find((el) => el.willValidate && !el.checkValidity());
+    if (bad) {
+      say("Some answers are missing or too short. Check the highlighted fields.", "error");
+      bad.focus();
       return;
     }
-    form.innerHTML = `<div class="done"><p class="kicker">Sent</p><h3>Application received.</h3><p>Staff will review it and the bot will message you on Discord with the result.</p></div>`;
-  } catch {
-    say("Couldn't reach our server. Try again in a few minutes.", "error");
-  } finally {
-    button.disabled = false;
-  }
-});
+
+    const data = Object.fromEntries(new FormData(form));
+    data.rules = form.elements.rules.checked;
+    Object.assign(data, extra);
+    const button = form.querySelector(".btn");
+    button.disabled = true;
+    say("Sending…");
+    try {
+      const res = await fetch(APPLY_ENDPOINT, {
+        method: "POST",
+        credentials: extra.position ? "include" : "omit", // open positions use the Discord login
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        say(texts[out.error] || "Something went wrong on our side. Try again in a few minutes.", "error");
+        if (out.error === "not_in_server") form.elements.discord.focus();
+        return;
+      }
+      form.innerHTML = `<div class="done"><p class="kicker">Sent</p><h3>Application received.</h3><p>Staff will review it and the bot will message you on Discord with the result.</p></div>`;
+    } catch {
+      say("Couldn't reach our server. Try again in a few minutes.", "error");
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+if (form) applicationForm(form, { type: "lapd" });
 
 document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));

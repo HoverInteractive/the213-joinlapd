@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open positions · Join the LAPD · THE 213</title>
+  <meta name="description" content="All open positions at the LAPD on THE 213. Pick one and apply.">
+  <meta name="theme-color" content="#062f7a">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/join.css?v=6">
+</head>
+<body>
+<!--
+  The positions come from assets/data/positions.json. Add and remove them in the admin panel (admin.the213.org).
+  positions.html shows the list, positions.html?position=<id> shows one position with its application form.
+-->
+
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="logo" href="./" aria-label="Join LAPD home">
+        <img src="assets/img/badge.webp" alt="" width="40" height="40">
+        <span class="logo-text"><b>Join the LAPD</b></span>
+      </a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="menu" aria-label="Main">
+        <a href="./#apply">Apply now!</a>
+        <a href="positions.html" aria-current="page">Open positions</a>
+        <a href="./#requirements">Requirements</a>
+        <a href="./#academy">Academy</a>
+        <a href="./#process">Hiring process</a>
+        <a href="./#faq">FAQs</a>
+        <a class="menu-home" href="https://lapd.the213.org">LAPD home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- the list -->
+    <div id="list-view">
+      <section class="page-head">
+        <div class="wrap">
+          <p class="kicker">LAPD careers</p>
+          <h1>Open positions</h1>
+          <p>Pick a position to read what the job is and apply for it.</p>
+        </div>
+      </section>
+      <section class="wrap jobs-wrap">
+        <p class="jobs-note" role="status">Loading…</p>
+        <ul class="jobs"></ul>
+      </section>
+    </div>
+
+    <!-- one position -->
+    <div id="job-view" hidden>
+      <section class="page-head">
+        <div class="wrap">
+          <a class="back" href="positions.html">All open positions</a>
+          <h1 data-job="title"></h1>
+          <p data-job="meta"></p>
+        </div>
+      </section>
+      <section class="wrap job-body">
+        <div>
+          <h2>The job</h2>
+          <p class="job-text" data-job="description"></p>
+        </div>
+        <div data-job="needs">
+          <h2>Requirements</h2>
+          <ul class="ticks" data-job="requirements"></ul>
+        </div>
+      </section>
+
+      <section class="apply" id="apply">
+        <div class="wrap apply-in">
+          <div class="apply-head">
+            <p class="kicker">Apply now</p>
+            <h2>Application</h2>
+            <p>Open positions are only for LAPD officers. Log in with Discord so we can check your role. The bot messages you there with the result.</p>
+          </div>
+
+          <div class="form gate" data-gate>
+            <p class="gate-text" role="status">Loading…</p>
+            <a class="btn" data-login hidden>Log in with Discord</a>
+          </div>
+
+          <form class="form" id="position-form" novalidate hidden>
+            <p class="signed-in"><img alt="" width="40" height="40" hidden><span>Logged in as <b></b></span><a data-login>Not you?</a></p>
+            <fieldset>
+              <legend>About you</legend>
+              <label class="field">Officer name
+                <input name="character" type="text" maxlength="60" placeholder="First and last name" required>
+              </label>
+              <label class="field">When are you usually online?
+                <input name="availability" type="text" maxlength="200" placeholder="e.g. weekday evenings, most weekends" required>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>The position</legend>
+              <label class="field">What experience do you have that fits this position?
+                <textarea name="experience" rows="4" maxlength="1000" required></textarea>
+              </label>
+              <label class="field">Why do you want this position?
+                <textarea name="why" rows="5" minlength="100" maxlength="1500" required></textarea>
+                <small class="count" data-count-for="why"></small>
+              </label>
+            </fieldset>
+
+            <label class="check">
+              <input name="rules" type="checkbox" required>
+              <span>I've read and will follow the <a href="https://the213.org/rules.html">server rules</a>.</span>
+            </label>
+            <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+
+            <div class="submit">
+              <button class="btn" type="submit">Send application</button>
+              <p class="msg" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="logo footer-logo" href="./" aria-label="Join LAPD home">
+        <img src="assets/img/badge.webp" alt="" width="40" height="40">
+        <span class="logo-text"><b>Join the LAPD</b></span>
+      </a>
+      <ul>
+        <li><a href="https://lapd.the213.org">LAPD home</a></li>
+        <li><a href="./#apply">Apply now!</a></li>
+        <li><a href="positions.html">Open positions</a></li>
+      </ul>
+      <ul>
+        <li><a href="./#requirements">Requirements</a></li>
+        <li><a href="./#academy">Academy</a></li>
+        <li><a href="./#process">Hiring process</a></li>
+        <li><a href="./#faq">FAQs</a></li>
+      </ul>
+      <ul>
+        <li><a href="https://the213.org">THE 213</a></li>
+        <li><a href="#" data-discord>Discord</a></li>
+      </ul>
+    </div>
+    <div class="wrap footer-bottom">© <span data-year>2026</span> THE 213. A roleplay department on a FiveM server. Not affiliated with the real LAPD.</div>
+  </footer>
+
+  <script src="assets/js/join.js?v=pos1"></script>
+  <script src="assets/js/positions.js?v=1"></script>
+</body>
+</html>
