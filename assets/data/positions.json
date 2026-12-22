@@ -34,5 +34,17 @@
       "Strong leadership and decision-making abilities",
       "Experience managing personnel and field operations"
     ]
+  },
+  {
+    "id": "assistant-patrol-watch-commander-sergean",
+    "title": "Assistant Patrol Watch Commander (Sergeant II)",
+    "unit": "Southwest Area",
+    "description": "The Assistant Patrol Watch Commander assists the Watch Commander in managing patrol operations during an assigned watch. Responsibilities include providing line supervision, monitoring Basic Car activities, coordinating patrol resources and assisting with crime-control and problem-solving initiatives. The Assistant Watch Commander performs supervisory responsibilities delegated by the Watch Commander.",
+    "requirements": [
+      "Substantial patrol supervisory experience",
+      "Knowledge of Basic Car operations",
+      "Strong organisational and communication skills",
+      "Appointment to the Assistant Watch Commander assignment"
+    ]
   }
 ]
