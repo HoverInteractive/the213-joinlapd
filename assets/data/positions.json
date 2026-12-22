@@ -46,5 +46,17 @@
       "Strong organisational and communication skills",
       "Appointment to the Assistant Watch Commander assignment"
     ]
+  },
+  {
+    "id": "patrol-sergeant-sergeant-i",
+    "title": "Patrol Sergeant (Sergeant I)",
+    "unit": "Southwest Area",
+    "description": "The Patrol Sergeant provides direct supervision to assigned patrol officers. Responsibilities include supervising field activities, preparing patrol assignments, conducting roll-call briefings and training, inspecting personnel and equipment, reviewing reports and responding to incidents requiring supervisory attention. The Sergeant is responsible for ensuring that assigned personnel perform their duties in accordance with departmental policies and procedures.",
+    "requirements": [
+      "Demonstrated patrol experience",
+      "Strong knowledge of departmental policies and procedures",
+      "Experience supervising personnel",
+      "Ability to conduct roll-call training and evaluate officers"
+    ]
   }
 ]
