@@ -122,5 +122,18 @@
       "Excellent interviewing and report-writing skills",
       "Ability to conduct independent investigations"
     ]
+  },
+  {
+    "id": "desk-officer-police-officer-ii-iii",
+    "title": "Desk Officer (Police Officer II / III)",
+    "unit": "Southwest Area",
+    "description": "The Desk Officer serves as an initial point of contact for members of the public visiting Southwest Community Police Station. Responsibilities include handling general inquiries, receiving information from members of the public, directing visitors to the appropriate station personnel and providing information regarding available police services. The Desk Officer also handles matters presented at the front desk within the scope of the assignment.",
+    "requirements": [
+      "Current LAPD Police Officer II or III",
+      "Knowledge of station procedures",
+      "Professional communication and customer service skills",
+      "Ability to handle public inquiries",
+      "Strong organisational and interpersonal abilities"
+    ]
   }
 ]
