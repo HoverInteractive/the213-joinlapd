@@ -110,5 +110,17 @@
       "Experience reviewing and supervising investigations",
       "Demonstrated leadership and analytical abilities"
     ]
+  },
+  {
+    "id": "detective-i",
+    "title": "Detective I",
+    "unit": "Southwest Area",
+    "description": "Detectives are responsible for conducting preliminary and follow-up investigations into criminal offences reported within Southwest Area. Responsibilities include interviewing victims, witnesses and suspects, gathering and reviewing evidence, identifying investigative leads, preparing investigative reports and coordinating with other investigative personnel. Detectives prepare cases for prosecution and may be required to provide testimony in court.",
+    "requirements": [
+      "Successful completion of the Detective selection process",
+      "Strong knowledge of criminal investigation procedures",
+      "Excellent interviewing and report-writing skills",
+      "Ability to conduct independent investigations"
+    ]
   }
 ]
