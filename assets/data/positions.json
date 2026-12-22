@@ -22,5 +22,17 @@
       "Strong leadership and operational management abilities",
       "Appointment by departmental command staff"
     ]
+  },
+  {
+    "id": "watch-commander-lieutenant-i",
+    "title": "Watch Commander (Lieutenant I)",
+    "unit": "Southwest Area",
+    "description": "The Watch Commander is responsible for the supervision and management of an assigned patrol watch within Southwest Area. This position oversees patrol supervisors and personnel, ensures appropriate deployment of resources, monitors significant incidents and responds to incidents requiring command-level supervision. The Watch Commander maintains communication with the Area and Patrol Commanding Officers.",
+    "requirements": [
+      "Extensive patrol supervisory experience",
+      "Knowledge of LAPD operational procedures",
+      "Strong leadership and decision-making abilities",
+      "Experience managing personnel and field operations"
+    ]
   }
 ]
