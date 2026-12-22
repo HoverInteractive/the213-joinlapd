@@ -135,5 +135,17 @@
       "Ability to handle public inquiries",
       "Strong organisational and interpersonal abilities"
     ]
+  },
+  {
+    "id": "area-adjutant",
+    "title": "Area Adjutant",
+    "unit": "Southwest Area",
+    "description": "The Area Adjutant provides administrative support to the Area Commanding Officer and Southwest Area command staff. Responsibilities include coordinating official correspondence, maintaining administrative documentation, assisting with personnel administration, monitoring administrative matters and ensuring that documents requiring command review are properly processed. The position supports the administrative management of the Area.",
+    "requirements": [
+      "Previous law enforcement administrative experience",
+      "Knowledge of departmental procedures",
+      "Excellent written and organisational abilities",
+      "Ability to handle confidential administrative information"
+    ]
   }
 ]
