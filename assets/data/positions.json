@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "area-commanding-officer-captain-iii",
+    "title": "Area Commanding Officer (Captain III)",
+    "unit": "Southwest Area",
+    "description": "The Area Commanding Officer exercises overall command of Southwest Area. This position is responsible for the administration, leadership and operational effectiveness of the Area, including patrol, investigative and administrative functions. The Commanding Officer establishes area priorities, supervises senior personnel, ensures compliance with departmental policies and represents Southwest Area in departmental and community matters.",
+    "requirements": [
+      "Extensive supervisory and command experience",
+      "Comprehensive knowledge of LAPD policies and procedures",
+      "Demonstrated leadership and administrative abilities",
+      "Appointment by departmental command staff"
+    ]
+  }
+]
