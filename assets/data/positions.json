@@ -58,5 +58,18 @@
       "Experience supervising personnel",
       "Ability to conduct roll-call training and evaluate officers"
     ]
+  },
+  {
+    "id": "field-training-officer-fto",
+    "title": "Field Training Officer (FTO)",
+    "unit": "Southwest Area",
+    "description": "The Field Training Officer is responsible for the practical field training and evaluation of probationary police officers following their completion of the police academy. The FTO provides instruction in patrol procedures, law enforcement practices and departmental policies. Responsibilities include supervising probationary officers during field assignments, evaluating their performance and documenting their progress throughout the field training programme.",
+    "requirements": [
+      "Current LAPD Police Officer III",
+      "Successful completion of FTO selection and training",
+      "Demonstrated patrol experience",
+      "Strong knowledge of departmental policies and procedures",
+      "Excellent instructional and communication skills"
+    ]
   }
 ]
