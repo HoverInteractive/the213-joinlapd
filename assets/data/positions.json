@@ -97,5 +97,18 @@
       "Demonstrated supervisory abilities",
       "Excellent communication and organisational skills"
     ]
+  },
+  {
+    "id": "detective-supervisor-detective-ii-iii",
+    "title": "Detective Supervisor (Detective II / III)",
+    "unit": "Southwest Area",
+    "description": "The Detective Supervisor oversees assigned investigative personnel and provides direction on criminal investigations conducted within Southwest Area. Responsibilities include reviewing investigative reports, monitoring case progress, providing investigative guidance, coordinating investigative resources and ensuring that investigations are properly documented. The supervisor also communicates significant investigative developments to the appropriate command personnel.",
+    "requirements": [
+      "Current LAPD Detective II or III",
+      "Extensive criminal investigative experience",
+      "Strong knowledge of investigative procedures",
+      "Experience reviewing and supervising investigations",
+      "Demonstrated leadership and analytical abilities"
+    ]
   }
 ]
