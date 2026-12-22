@@ -71,5 +71,18 @@
       "Strong knowledge of departmental policies and procedures",
       "Excellent instructional and communication skills"
     ]
+  },
+  {
+    "id": "senior-lead-officer-slo",
+    "title": "Senior Lead Officer (SLO)",
+    "unit": "Southwest Area",
+    "description": "The Senior Lead Officer serves as the primary police liaison for an assigned geographical Basic Car area within Southwest Area. Responsibilities include monitoring local crime trends, working with residents and businesses, coordinating with Community-Police Advisory Boards, identifying recurring neighbourhood problems and developing directed patrol strategies. Senior Lead Officers also coordinate with Area detectives and other personnel regarding local crime patterns and community concerns.",
+    "requirements": [
+      "Current LAPD Police Officer II or III",
+      "Experience in patrol operations",
+      "Strong knowledge of the assigned geographical area",
+      "Excellent communication and community engagement skills",
+      "Understanding of crime prevention and problem-solving strategies"
+    ]
   }
 ]
