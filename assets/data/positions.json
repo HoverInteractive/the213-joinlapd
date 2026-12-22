@@ -84,5 +84,18 @@
       "Excellent communication and community engagement skills",
       "Understanding of crime prevention and problem-solving strategies"
     ]
+  },
+  {
+    "id": "officer-in-charge-oic-community-relation",
+    "title": "Officer-in-Charge (OIC) – Community Relations Office",
+    "unit": "Southwest Area",
+    "description": "The Officer-in-Charge supervises the Southwest Area Community Relations Office. Responsibilities include overseeing community policing activities, coordinating community-based programmes and volunteer opportunities, maintaining relationships with community organisations and providing direction to personnel assigned to community relations. The OIC also coordinates community engagement initiatives and reports relevant community concerns to station command.",
+    "requirements": [
+      "Current LAPD Sergeant I",
+      "Experience in patrol and community relations",
+      "Knowledge of LAPD community policing programmes",
+      "Demonstrated supervisory abilities",
+      "Excellent communication and organisational skills"
+    ]
   }
 ]
