@@ -8,6 +8,9 @@
   const note = $(".jobs-note");
   const metaOf = (unit, who) => [unit, who].filter(Boolean).join(" · ");
   const OFFICERS = "LAPD officers only";
+  const NO_CHARACTER = "We have no record of an officer with that name and date of birth. Fill them in exactly as they are on your driver's license.";
+  const WRONG_SERIAL = "That serial number doesn't match this officer. You can find it on your LAPD ID card.";
+  const CHECK_DOWN = "We can't check your details right now. Try again in a few minutes.";
   const say = (text) => { note.textContent = text; note.hidden = !text; };
 
   let positions;
@@ -64,11 +67,73 @@
       not_officer: "This position is only open to LAPD officers.",
       pending: "You already have an application for this position waiting for review. You'll hear back on Discord.",
       position_closed: "This position is no longer open.",
+      no_character: NO_CHARACTER,
+      wrong_serial: WRONG_SERIAL,
+      check_down: CHECK_DOWN,
     });
+    officerCheck($("#position-form"));
     listView.hidden = true;
     jobView.hidden = false;
     if (location.hash) $(location.hash)?.scrollIntoView({ behavior: "instant" }); // back from the Discord login
     checkLogin(p);
+  }
+
+  // Checks the name, date of birth and serial number against the server while they're filled in, and fills in the address.
+  // The bot checks them again when the application is sent.
+  function officerCheck(form) {
+    const { character, dob, serial, address } = form.elements;
+    const status = form.querySelector(".record");
+    let timer, latest = 0;
+
+    const show = (text, kind) => {
+      status.textContent = text;
+      status.dataset.kind = kind || "";
+      status.hidden = !text;
+    };
+
+    // 01021990 becomes 01/02/1990 while typing
+    dob.addEventListener("input", (e) => {
+      if (e.inputType?.startsWith("delete") || dob.selectionStart !== dob.value.length) return;
+      const [, m, d, y] = dob.value.replace(/^(\d)\//, "0$1/").replace(/^(\d\d\/)(\d)\//, (_, a, b) => `${a}0${b}/`)
+        .replace(/\D/g, "").match(/^(\d{0,2})(\d{0,2})(\d{0,4})/);
+      dob.value = m + (m.length === 2 ? "/" : "") + d + (d.length === 2 ? "/" : "") + y;
+    });
+
+    async function check(turn) {
+      let res, out;
+      try {
+        res = await fetch(`${APPLY_ENDPOINT}/officer`, {
+          method: "POST",
+          credentials: "include",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ character: character.value, dob: dob.value, serial: serial.value }),
+        });
+        out = await res.json();
+      } catch { /* shown below */ }
+      if (turn !== latest) return; // something was changed in the meantime
+      if (!res?.ok || !out) return show(res?.status === 401 ? "Your login expired. Copy your answers, reload the page and log in again." : CHECK_DOWN, "error");
+
+      address.value = out.address || "";
+      if (!out.character) {
+        dob.setCustomValidity(NO_CHARACTER);
+        return show(NO_CHARACTER, "error");
+      }
+      if (!serial.value.trim()) return show("");
+      serial.setCustomValidity(out.serial ? "" : WRONG_SERIAL);
+      show(out.serial ? "Your details match our records." : WRONG_SERIAL, out.serial ? "ok" : "error");
+    }
+
+    for (const field of [character, dob, serial]) {
+      field.addEventListener("input", () => {
+        clearTimeout(timer);
+        const turn = ++latest;
+        dob.setCustomValidity("");
+        serial.setCustomValidity("");
+        show("");
+        if (field !== serial) address.value = "";
+        if (character.value.trim() && dob.value && dob.checkValidity()) timer = setTimeout(check, 500, turn);
+      });
+    }
   }
 
   // Shows the form to logged-in LAPD officers, and a login button or the reason why not to everyone else.

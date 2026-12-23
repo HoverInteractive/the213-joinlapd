@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/join.css?v=6">
+  <link rel="stylesheet" href="assets/css/join.css?v=7">
 </head>
 <body>
 <!--
@@ -92,11 +92,31 @@
             <fieldset>
               <legend>About you</legend>
               <label class="field">Officer name
-                <input name="character" type="text" maxlength="60" placeholder="First and last name" required>
+                <input name="character" type="text" maxlength="60" autocomplete="off" placeholder="First and last name" required>
               </label>
+              <div class="row row-half">
+                <label class="field">Date of birth
+                  <input name="dob" type="text" maxlength="10" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}" inputmode="numeric" autocomplete="off" placeholder="MM/DD/YYYY" required>
+                </label>
+                <label class="field">Serial number
+                  <input name="serial" type="text" maxlength="6" autocomplete="off" placeholder="On your LAPD ID card" required>
+                </label>
+              </div>
+              <label class="field">Address
+                <input name="address" type="text" placeholder="Filled in from your record" readonly tabindex="-1">
+              </label>
+              <p class="record" role="status" hidden></p>
               <label class="field">When are you usually online?
                 <input name="availability" type="text" maxlength="200" placeholder="e.g. weekday evenings, most weekends" required>
               </label>
+              <div class="row row-half">
+                <label class="field">Time zone
+                  <input name="timezone" type="text" maxlength="40" autocomplete="off" placeholder="e.g. CET or GMT+1" required>
+                </label>
+                <label class="field">How long have you been with the LAPD?
+                  <input name="tenure" type="text" maxlength="60" autocomplete="off" placeholder="e.g. 3 months" required>
+                </label>
+              </div>
             </fieldset>
 
             <fieldset>
@@ -107,6 +127,15 @@
               <label class="field">Why do you want this position?
                 <textarea name="why" rows="5" minlength="100" maxlength="1500" required></textarea>
                 <small class="count" data-count-for="why"></small>
+              </label>
+              <label class="field">What are you good at, and what do you still need to work on?
+                <textarea name="strengths" rows="3" maxlength="500" required></textarea>
+              </label>
+              <label class="field">You and another officer disagree about how to handle something. What do you do?
+                <textarea name="conflict" rows="3" maxlength="500" required></textarea>
+              </label>
+              <label class="field">Have you ever been disciplined in the department? If so, what for?
+                <textarea name="discipline" rows="2" maxlength="300" required></textarea>
               </label>
             </fieldset>
 
@@ -152,6 +181,6 @@
   </footer>
 
   <script src="assets/js/join.js?v=pos1"></script>
-  <script src="assets/js/positions.js?v=1"></script>
+  <script src="assets/js/positions.js?v=2"></script>
 </body>
 </html>
