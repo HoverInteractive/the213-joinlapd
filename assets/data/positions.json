@@ -6,10 +6,10 @@
     "unit": "Southwest Area",
     "description": "The Area Commanding Officer exercises overall command of Southwest Area. This position is responsible for the administration, leadership and operational effectiveness of the Area, including patrol, investigative and administrative functions. The Commanding Officer establishes area priorities, supervises senior personnel, ensures compliance with departmental policies and represents Southwest Area in departmental and community matters.",
     "requirements": [
-      "Extensive supervisory and command experience",
-      "Comprehensive knowledge of LAPD policies and procedures",
+      "Extensive supervisory and command experience in law enforcement roleplay, on any server",
+      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
       "Demonstrated leadership and administrative abilities",
-      "Appointment by departmental command staff"
+      "Approval by high command after the Hiring Board has voted"
     ]
   },
   {
@@ -19,10 +19,10 @@
     "unit": "Southwest Area",
     "description": "The Patrol Commanding Officer exercises command over patrol operations within Southwest Area. This position oversees patrol personnel, watch commanders and field operations. Responsibilities include supervising patrol deployment, monitoring operational performance, implementing crime-reduction priorities and ensuring that patrol operations comply with departmental policies and procedures.",
     "requirements": [
-      "Extensive patrol and supervisory experience",
-      "Comprehensive knowledge of patrol operations",
+      "Extensive patrol and supervisory experience in law enforcement roleplay, on any server",
+      "Good knowledge of how patrol operations work",
       "Strong leadership and operational management abilities",
-      "Appointment by departmental command staff"
+      "Approval by high command after the Hiring Board has voted"
     ]
   },
   {
@@ -32,10 +32,11 @@
     "unit": "Southwest Area",
     "description": "The Watch Commander is responsible for the supervision and management of an assigned patrol watch within Southwest Area. This position oversees patrol supervisors and personnel, ensures appropriate deployment of resources, monitors significant incidents and responds to incidents requiring command-level supervision. The Watch Commander maintains communication with the Area and Patrol Commanding Officers.",
     "requirements": [
-      "Extensive patrol supervisory experience",
-      "Knowledge of LAPD operational procedures",
+      "Patrol supervisory experience in law enforcement roleplay, on any server",
+      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
       "Strong leadership and decision-making abilities",
-      "Experience managing personnel and field operations"
+      "Experience managing personnel and field operations",
+      "Approval by high command after the Hiring Board has voted"
     ]
   },
   {
@@ -45,10 +46,9 @@
     "unit": "Southwest Area",
     "description": "The Assistant Patrol Watch Commander assists the Watch Commander in managing patrol operations during an assigned watch. Responsibilities include providing line supervision, monitoring Basic Car activities, coordinating patrol resources and assisting with crime-control and problem-solving initiatives. The Assistant Watch Commander performs supervisory responsibilities delegated by the Watch Commander.",
     "requirements": [
-      "Substantial patrol supervisory experience",
-      "Knowledge of Basic Car operations",
-      "Strong organisational and communication skills",
-      "Appointment to the Assistant Watch Commander assignment"
+      "Patrol supervisory experience in law enforcement roleplay, on any server",
+      "Willingness to learn how our Basic Cars and patrol watches work",
+      "Strong organisational and communication skills"
     ]
   },
   {
@@ -58,10 +58,10 @@
     "unit": "Southwest Area",
     "description": "The Patrol Sergeant provides direct supervision to assigned patrol officers. Responsibilities include supervising field activities, preparing patrol assignments, conducting roll-call briefings and training, inspecting personnel and equipment, reviewing reports and responding to incidents requiring supervisory attention. The Sergeant is responsible for ensuring that assigned personnel perform their duties in accordance with departmental policies and procedures.",
     "requirements": [
-      "Demonstrated patrol experience",
-      "Strong knowledge of departmental policies and procedures",
-      "Experience supervising personnel",
-      "Ability to conduct roll-call training and evaluate officers"
+      "Patrol experience in law enforcement roleplay, on any server",
+      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
+      "Experience supervising others",
+      "Ability to lead roll-call training and evaluate officers"
     ]
   },
   {
@@ -71,10 +71,9 @@
     "unit": "Southwest Area",
     "description": "The Field Training Officer is responsible for the practical field training and evaluation of probationary police officers following their completion of the police academy. The FTO provides instruction in patrol procedures, law enforcement practices and departmental policies. Responsibilities include supervising probationary officers during field assignments, evaluating their performance and documenting their progress throughout the field training programme.",
     "requirements": [
-      "Current LAPD Police Officer III",
-      "Successful completion of FTO selection and training",
-      "Demonstrated patrol experience",
-      "Strong knowledge of departmental policies and procedures",
+      "Solid patrol experience in law enforcement roleplay, on any server",
+      "Willingness to complete our FTO training before you train others",
+      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
       "Excellent instructional and communication skills"
     ]
   },
@@ -85,9 +84,8 @@
     "unit": "Southwest Area",
     "description": "The Senior Lead Officer serves as the primary police liaison for an assigned geographical Basic Car area within Southwest Area. Responsibilities include monitoring local crime trends, working with residents and businesses, coordinating with Community-Police Advisory Boards, identifying recurring neighbourhood problems and developing directed patrol strategies. Senior Lead Officers also coordinate with Area detectives and other personnel regarding local crime patterns and community concerns.",
     "requirements": [
-      "Current LAPD Police Officer II or III",
-      "Experience in patrol operations",
-      "Strong knowledge of the assigned geographical area",
+      "Patrol experience in law enforcement roleplay, on any server",
+      "Willingness to get to know Southwest Area and the people in it",
       "Excellent communication and community engagement skills",
       "Understanding of crime prevention and problem-solving strategies"
     ]
@@ -99,10 +97,9 @@
     "unit": "Southwest Area",
     "description": "The Officer-in-Charge supervises the Southwest Area Community Relations Office. Responsibilities include overseeing community policing activities, coordinating community-based programmes and volunteer opportunities, maintaining relationships with community organisations and providing direction to personnel assigned to community relations. The OIC also coordinates community engagement initiatives and reports relevant community concerns to station command.",
     "requirements": [
-      "Current LAPD Sergeant I",
-      "Experience in patrol and community relations",
-      "Knowledge of LAPD community policing programmes",
-      "Demonstrated supervisory abilities",
+      "Experience in patrol or community relations, on any server",
+      "Interest in community policing and organising community events",
+      "Ability to supervise a small team",
       "Excellent communication and organisational skills"
     ]
   },
@@ -113,8 +110,7 @@
     "unit": "Southwest Area",
     "description": "The Detective Supervisor oversees assigned investigative personnel and provides direction on criminal investigations conducted within Southwest Area. Responsibilities include reviewing investigative reports, monitoring case progress, providing investigative guidance, coordinating investigative resources and ensuring that investigations are properly documented. The supervisor also communicates significant investigative developments to the appropriate command personnel.",
     "requirements": [
-      "Current LAPD Detective II or III",
-      "Extensive criminal investigative experience",
+      "Extensive criminal investigative experience in law enforcement roleplay, on any server",
       "Strong knowledge of investigative procedures",
       "Experience reviewing and supervising investigations",
       "Demonstrated leadership and analytical abilities"
@@ -127,8 +123,8 @@
     "unit": "Southwest Area",
     "description": "Detectives are responsible for conducting preliminary and follow-up investigations into criminal offences reported within Southwest Area. Responsibilities include interviewing victims, witnesses and suspects, gathering and reviewing evidence, identifying investigative leads, preparing investigative reports and coordinating with other investigative personnel. Detectives prepare cases for prosecution and may be required to provide testimony in court.",
     "requirements": [
-      "Successful completion of the Detective selection process",
-      "Strong knowledge of criminal investigation procedures",
+      "Experience with criminal investigations in law enforcement roleplay, on any server",
+      "Knowledge of criminal investigation procedures",
       "Excellent interviewing and report-writing skills",
       "Ability to conduct independent investigations"
     ]
@@ -140,8 +136,7 @@
     "unit": "Southwest Area",
     "description": "The Desk Officer serves as an initial point of contact for members of the public visiting Southwest Community Police Station. Responsibilities include handling general inquiries, receiving information from members of the public, directing visitors to the appropriate station personnel and providing information regarding available police services. The Desk Officer also handles matters presented at the front desk within the scope of the assignment.",
     "requirements": [
-      "Current LAPD Police Officer II or III",
-      "Knowledge of station procedures",
+      "Willingness to learn our station procedures",
       "Professional communication and customer service skills",
       "Ability to handle public inquiries",
       "Strong organisational and interpersonal abilities"
@@ -154,8 +149,8 @@
     "unit": "Southwest Area",
     "description": "The Area Adjutant provides administrative support to the Area Commanding Officer and Southwest Area command staff. Responsibilities include coordinating official correspondence, maintaining administrative documentation, assisting with personnel administration, monitoring administrative matters and ensuring that documents requiring command review are properly processed. The position supports the administrative management of the Area.",
     "requirements": [
-      "Previous law enforcement administrative experience",
-      "Knowledge of departmental procedures",
+      "Administrative experience, in roleplay or elsewhere",
+      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
       "Excellent written and organisational abilities",
       "Ability to handle confidential administrative information"
     ]
