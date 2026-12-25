@@ -105,11 +105,12 @@ h2 { font-size: clamp(38px, 5vw, 56px); color: var(--blue); }
 .apply h2 { color: #fff; margin-bottom: 18px; }
 .apply-head p { color: #c4d1e8; }
 .apply-closed { grid-column: 2; margin: 0; padding: 30px; border-radius: 8px; background: rgba(255,255,255,.08); font-size: 19px; }
-.apply-closed a { color: var(--yellow); }
+.apply-closed a, .apply-head a { color: var(--yellow); }
 .form { background: #fff; color: var(--ink); border-radius: 8px; padding: 40px; }
 fieldset { border: 0; margin: 0 0 26px; padding: 0; }
 legend { font-family: var(--head); font-weight: 700; font-size: 24px; text-transform: uppercase; color: var(--navy); margin-bottom: 14px; }
 .row { display: grid; grid-template-columns: 1fr 120px; gap: 16px; }
+.row-half { grid-template-columns: 1fr 1fr; }
 .field { display: block; margin-bottom: 16px; font-weight: 600; font-size: 15px; }
 .field input, .field textarea { display: block; width: 100%; margin-top: 6px; padding: 12px 14px; border: 1px solid #b8c4d4; border-radius: 4px; font: 400 16px var(--body); color: var(--ink); background: #f7f9fc; }
 .field textarea { resize: vertical; }
@@ -158,11 +159,6 @@ legend { font-family: var(--head); font-weight: 700; font-size: 24px; text-trans
 .gate .btn { display: inline-block; text-decoration: none; text-align: center; }
 .gate-text { margin: 0; font-size: 18px; }
 .gate-text:has(+ .btn:not([hidden])) { margin-bottom: 24px; }
-.row-half { grid-template-columns: 1fr 1fr; align-items: end; }
-.field input[readonly] { background: #e9eef5; color: var(--muted); cursor: default; }
-.record { margin: 0 0 20px; font-size: 15px; color: var(--muted); }
-.record[data-kind=ok] { color: #1c8a4a; }
-.record[data-kind=error] { color: #c63d33; }
 .signed-in { display: flex; align-items: center; gap: 12px; margin: 0 0 26px; padding-bottom: 22px; border-bottom: 1px solid #dbe3ee; font-size: 15px; }
 .signed-in img { border-radius: 50%; }
 .signed-in a { margin-left: auto; color: var(--blue); }

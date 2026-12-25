@@ -2,6 +2,7 @@
   {
     "id": "area-commanding-officer-captain-iii",
     "title": "Area Commanding Officer (Captain III)",
+    "rank": "capt3",
     "unit": "Southwest Area",
     "description": "The Area Commanding Officer exercises overall command of Southwest Area. This position is responsible for the administration, leadership and operational effectiveness of the Area, including patrol, investigative and administrative functions. The Commanding Officer establishes area priorities, supervises senior personnel, ensures compliance with departmental policies and represents Southwest Area in departmental and community matters.",
     "requirements": [
@@ -14,6 +15,7 @@
   {
     "id": "patrol-commanding-officer-captain-i",
     "title": "Patrol Commanding Officer (Captain I)",
+    "rank": "capt1",
     "unit": "Southwest Area",
     "description": "The Patrol Commanding Officer exercises command over patrol operations within Southwest Area. This position oversees patrol personnel, watch commanders and field operations. Responsibilities include supervising patrol deployment, monitoring operational performance, implementing crime-reduction priorities and ensuring that patrol operations comply with departmental policies and procedures.",
     "requirements": [
@@ -26,6 +28,7 @@
   {
     "id": "watch-commander-lieutenant-i",
     "title": "Watch Commander (Lieutenant I)",
+    "rank": "lt1",
     "unit": "Southwest Area",
     "description": "The Watch Commander is responsible for the supervision and management of an assigned patrol watch within Southwest Area. This position oversees patrol supervisors and personnel, ensures appropriate deployment of resources, monitors significant incidents and responds to incidents requiring command-level supervision. The Watch Commander maintains communication with the Area and Patrol Commanding Officers.",
     "requirements": [
@@ -38,6 +41,7 @@
   {
     "id": "assistant-patrol-watch-commander-sergean",
     "title": "Assistant Patrol Watch Commander (Sergeant II)",
+    "rank": "sgt2",
     "unit": "Southwest Area",
     "description": "The Assistant Patrol Watch Commander assists the Watch Commander in managing patrol operations during an assigned watch. Responsibilities include providing line supervision, monitoring Basic Car activities, coordinating patrol resources and assisting with crime-control and problem-solving initiatives. The Assistant Watch Commander performs supervisory responsibilities delegated by the Watch Commander.",
     "requirements": [
@@ -50,6 +54,7 @@
   {
     "id": "patrol-sergeant-sergeant-i",
     "title": "Patrol Sergeant (Sergeant I)",
+    "rank": "sgt1",
     "unit": "Southwest Area",
     "description": "The Patrol Sergeant provides direct supervision to assigned patrol officers. Responsibilities include supervising field activities, preparing patrol assignments, conducting roll-call briefings and training, inspecting personnel and equipment, reviewing reports and responding to incidents requiring supervisory attention. The Sergeant is responsible for ensuring that assigned personnel perform their duties in accordance with departmental policies and procedures.",
     "requirements": [
@@ -62,6 +67,7 @@
   {
     "id": "field-training-officer-fto",
     "title": "Field Training Officer (FTO)",
+    "rank": "po3",
     "unit": "Southwest Area",
     "description": "The Field Training Officer is responsible for the practical field training and evaluation of probationary police officers following their completion of the police academy. The FTO provides instruction in patrol procedures, law enforcement practices and departmental policies. Responsibilities include supervising probationary officers during field assignments, evaluating their performance and documenting their progress throughout the field training programme.",
     "requirements": [
@@ -75,6 +81,7 @@
   {
     "id": "senior-lead-officer-slo",
     "title": "Senior Lead Officer (SLO)",
+    "rank": "po3p",
     "unit": "Southwest Area",
     "description": "The Senior Lead Officer serves as the primary police liaison for an assigned geographical Basic Car area within Southwest Area. Responsibilities include monitoring local crime trends, working with residents and businesses, coordinating with Community-Police Advisory Boards, identifying recurring neighbourhood problems and developing directed patrol strategies. Senior Lead Officers also coordinate with Area detectives and other personnel regarding local crime patterns and community concerns.",
     "requirements": [
@@ -88,6 +95,7 @@
   {
     "id": "officer-in-charge-oic-community-relation",
     "title": "Officer-in-Charge (OIC) – Community Relations Office",
+    "rank": "sgt1",
     "unit": "Southwest Area",
     "description": "The Officer-in-Charge supervises the Southwest Area Community Relations Office. Responsibilities include overseeing community policing activities, coordinating community-based programmes and volunteer opportunities, maintaining relationships with community organisations and providing direction to personnel assigned to community relations. The OIC also coordinates community engagement initiatives and reports relevant community concerns to station command.",
     "requirements": [
@@ -101,6 +109,7 @@
   {
     "id": "detective-supervisor-detective-ii-iii",
     "title": "Detective Supervisor (Detective II / III)",
+    "rank": "det3",
     "unit": "Southwest Area",
     "description": "The Detective Supervisor oversees assigned investigative personnel and provides direction on criminal investigations conducted within Southwest Area. Responsibilities include reviewing investigative reports, monitoring case progress, providing investigative guidance, coordinating investigative resources and ensuring that investigations are properly documented. The supervisor also communicates significant investigative developments to the appropriate command personnel.",
     "requirements": [
@@ -114,6 +123,7 @@
   {
     "id": "detective-i",
     "title": "Detective I",
+    "rank": "det1",
     "unit": "Southwest Area",
     "description": "Detectives are responsible for conducting preliminary and follow-up investigations into criminal offences reported within Southwest Area. Responsibilities include interviewing victims, witnesses and suspects, gathering and reviewing evidence, identifying investigative leads, preparing investigative reports and coordinating with other investigative personnel. Detectives prepare cases for prosecution and may be required to provide testimony in court.",
     "requirements": [
@@ -126,6 +136,7 @@
   {
     "id": "desk-officer-police-officer-ii-iii",
     "title": "Desk Officer (Police Officer II / III)",
+    "rank": "po3",
     "unit": "Southwest Area",
     "description": "The Desk Officer serves as an initial point of contact for members of the public visiting Southwest Community Police Station. Responsibilities include handling general inquiries, receiving information from members of the public, directing visitors to the appropriate station personnel and providing information regarding available police services. The Desk Officer also handles matters presented at the front desk within the scope of the assignment.",
     "requirements": [
@@ -139,6 +150,7 @@
   {
     "id": "area-adjutant",
     "title": "Area Adjutant",
+    "rank": "po3",
     "unit": "Southwest Area",
     "description": "The Area Adjutant provides administrative support to the Area Commanding Officer and Southwest Area command staff. Responsibilities include coordinating official correspondence, maintaining administrative documentation, assisting with personnel administration, monitoring administrative matters and ensuring that documents requiring command review are properly processed. The position supports the administrative management of the Area.",
     "requirements": [

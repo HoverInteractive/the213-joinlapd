@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/join.css?v=7">
+  <link rel="stylesheet" href="assets/css/join.css?v=9">
 </head>
 <body>
 <!--
@@ -79,7 +79,7 @@
           <div class="apply-head">
             <p class="kicker">Apply now</p>
             <h2>Application</h2>
-            <p>Open positions are only for LAPD officers. Log in with Discord so we can check your role. The bot messages you there with the result.</p>
+            <p>Log in with Discord first. The bot messages you there with the result, so you need to be in <a href="#" data-discord>our Discord</a>.</p>
           </div>
 
           <div class="form gate" data-gate>
@@ -91,32 +91,28 @@
             <p class="signed-in"><img alt="" width="40" height="40" hidden><span>Logged in as <b></b></span><a data-login>Not you?</a></p>
             <fieldset>
               <legend>About you</legend>
-              <label class="field">Officer name
-                <input name="character" type="text" autocomplete="off" placeholder="First and last name" required>
-              </label>
-              <div class="row row-half">
-                <label class="field">Date of birth
-                  <input name="dob" type="text" maxlength="10" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}" inputmode="numeric" autocomplete="off" placeholder="MM/DD/YYYY" required>
+              <div class="row">
+                <label class="field">Character name
+                  <input name="character" type="text" autocomplete="off" placeholder="First and last name" required>
                 </label>
-                <label class="field">Serial number
-                  <input name="serial" type="text" maxlength="6" autocomplete="off" placeholder="On your LAPD ID card" required>
+                <label class="field field-small">Age
+                  <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
                 </label>
               </div>
-              <label class="field">Address
-                <input name="address" type="text" placeholder="Filled in from your record" readonly tabindex="-1">
-              </label>
-              <p class="record" role="status" hidden></p>
+              <div class="row row-half">
+                <label class="field">Date of birth (optional)
+                  <input name="dob" type="text" maxlength="10" pattern="[0-9]{1,2}/[0-9]{1,2}/[0-9]{4}" inputmode="numeric" autocomplete="off" placeholder="MM/DD/YYYY">
+                </label>
+                <label class="field">Serial number (optional)
+                  <input name="serial" type="text" maxlength="6" autocomplete="off" placeholder="If you're an officer">
+                </label>
+              </div>
               <label class="field">When are you usually online?
                 <input name="availability" type="text" placeholder="e.g. weekday evenings, most weekends" required>
               </label>
-              <div class="row row-half">
-                <label class="field">Time zone
-                  <input name="timezone" type="text" autocomplete="off" placeholder="e.g. CET or GMT+1" required>
-                </label>
-                <label class="field">How long have you been with the LAPD?
-                  <input name="tenure" type="text" autocomplete="off" placeholder="e.g. 3 months" required>
-                </label>
-              </div>
+              <label class="field">Time zone
+                <input name="timezone" type="text" autocomplete="off" placeholder="e.g. CET or GMT+1" required>
+              </label>
             </fieldset>
 
             <fieldset>
@@ -133,9 +129,6 @@
               </label>
               <label class="field">You and another officer disagree about how to handle something. What do you do?
                 <textarea name="conflict" rows="3" required></textarea>
-              </label>
-              <label class="field">Have you ever been disciplined in the department? If so, what for?
-                <textarea name="discipline" rows="2" required></textarea>
               </label>
             </fieldset>
 
@@ -180,7 +173,7 @@
     <div class="wrap footer-bottom">© <span data-year>2026</span> THE 213. A roleplay department on a FiveM server. Not affiliated with the real LAPD.</div>
   </footer>
 
-  <script src="assets/js/join.js?v=pos1"></script>
-  <script src="assets/js/positions.js?v=2"></script>
+  <script src="assets/js/join.js?v=pos9"></script>
+  <script src="assets/js/positions.js?v=9"></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/join.css?v=6">
+  <link rel="stylesheet" href="assets/css/join.css?v=9">
 </head>
 <body>
 <!--
@@ -146,22 +146,23 @@
         <div class="apply-head">
           <p class="kicker">Apply now</p>
           <h2>LAPD application</h2>
-          <p>Use your Discord username so the bot can message you with the result. You need to be in our Discord.</p>
+          <p>Log in with Discord first. The bot messages you there with the result, so you need to be in <a href="#" data-discord>our Discord</a>.</p>
         </div>
 
         <p class="apply-closed" hidden>Applications are closed right now. We announce in our <a href="#" data-discord>Discord</a> when they open again.</p>
 
-        <form class="form" id="lapd-form" novalidate>
+        <div class="form gate" data-gate>
+          <p class="gate-text" role="status">Loading…</p>
+          <a class="btn" data-login hidden>Log in with Discord</a>
+        </div>
+
+        <form class="form" id="lapd-form" novalidate hidden>
+          <p class="signed-in"><img alt="" width="40" height="40" hidden><span>Logged in as <b></b></span><a data-login>Not you?</a></p>
           <fieldset>
             <legend>About you</legend>
-            <div class="row">
-              <label class="field">Discord username
-                <input name="discord" type="text" maxlength="40" autocomplete="off" placeholder="e.g. marcus.reed" required>
-              </label>
-              <label class="field field-small">Age
-                <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
-              </label>
-            </div>
+            <label class="field">Age
+              <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
+            </label>
             <label class="field">When are you usually online?
               <input name="availability" type="text" placeholder="e.g. weekday evenings, most weekends" required>
             </label>
@@ -241,6 +242,6 @@
     <div class="wrap footer-bottom">© <span data-year>2026</span> THE 213. A roleplay department on a FiveM server. Not affiliated with the real LAPD.</div>
   </footer>
 
-  <script src="assets/js/join.js?v=pos1"></script>
+  <script src="assets/js/join.js?v=pos9"></script>
 </body>
 </html>

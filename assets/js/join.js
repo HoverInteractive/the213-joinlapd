@@ -34,7 +34,7 @@ const form = document.getElementById("lapd-form"); // only on the front page
 if (form && !HIRING) {
   document.querySelector("[data-hiring-title]").textContent = "Applications closed";
   document.querySelector(".apply-closed").hidden = false;
-  form.hidden = true;
+  document.querySelector("[data-gate]").hidden = true;
 }
 
 // Mobile menu
@@ -92,7 +92,8 @@ if (form) {
 
 // Sending the application to the Discord bot
 const ERRORS = {
-  not_in_server: "We couldn't find that Discord username in our server. Join the Discord first, check the spelling (your username, not your display name) and send it again.",
+  login: "Your login expired. Copy your answers, reload the page and log in again.",
+  not_in_server: "You're not in our Discord anymore. Join it again first.",
   pending: "You already have an LAPD application waiting for review. You'll hear back on Discord.",
   already_accepted: "You're already in the LAPD.",
   closed: "Applications are closed right now.",
@@ -136,14 +137,13 @@ function applicationForm(form, extra, errors = {}) {
     try {
       const res = await fetch(APPLY_ENDPOINT, {
         method: "POST",
-        credentials: extra.position ? "include" : "omit", // open positions use the Discord login
+        credentials: "include", // the Discord login
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
       });
       const out = await res.json().catch(() => ({}));
       if (!res.ok) {
         say(texts[out.error] || "Something went wrong on our side. Try again in a few minutes.", "error");
-        if (out.error === "not_in_server") form.elements.discord.focus();
         return;
       }
       form.innerHTML = `<div class="done"><p class="kicker">Sent</p><h3>Application received.</h3><p>Staff will review it and the bot will message you on Discord with the result.</p></div>`;
@@ -154,6 +154,40 @@ function applicationForm(form, extra, errors = {}) {
     }
   });
 }
-if (form) applicationForm(form, { type: "lapd" });
+
+// Shows the form to people who logged in with Discord, and a login button to everyone else. back = where the login returns to.
+async function loginGate(form, back) {
+  const box = document.querySelector("[data-gate]");
+  const button = box.querySelector("[data-login]");
+  const gate = (text, label) => {
+    box.querySelector(".gate-text").textContent = text;
+    button.hidden = !label;
+    button.textContent = label || "";
+  };
+  document.querySelectorAll("[data-login]").forEach((a) => (a.href = `${APPLY_ENDPOINT}/login?${back}`));
+
+  let res, me;
+  try {
+    res = await fetch(`${APPLY_ENDPOINT}/me`, { credentials: "include" });
+    me = await res.json();
+  } catch {
+    return gate("Couldn't reach our server. Try again in a few minutes.");
+  }
+  if (res.status === 401) {
+    return gate(new URLSearchParams(location.search).get("login") ? "The Discord login didn't work. Try again." : "Log in to fill in the application.", "Log in with Discord");
+  }
+  if (!res.ok) return gate("Something went wrong on our side. Try again in a few minutes.");
+  if (!me.member) return gate(`You're logged in as ${me.name}, but that account isn't in our Discord. Join it first, then reload this page.`, "Use another account");
+
+  const img = form.querySelector(".signed-in img");
+  if (me.avatar) { img.src = me.avatar; img.hidden = false; }
+  form.querySelector(".signed-in b").textContent = me.name;
+  box.hidden = true;
+  form.hidden = false;
+}
+if (form) {
+  applicationForm(form, { type: "lapd" });
+  if (HIRING) loginGate(form, "to=join");
+}
 
 document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
