@@ -91,19 +91,6 @@
     ]
   },
   {
-    "id": "officer-in-charge-oic-community-relation",
-    "title": "Officer-in-Charge (OIC) – Community Relations Office",
-    "rank": "sgt1",
-    "unit": "Southwest Area",
-    "description": "The Officer-in-Charge supervises the Southwest Area Community Relations Office. Responsibilities include overseeing community policing activities, coordinating community-based programmes and volunteer opportunities, maintaining relationships with community organisations and providing direction to personnel assigned to community relations. The OIC also coordinates community engagement initiatives and reports relevant community concerns to station command.",
-    "requirements": [
-      "Experience in patrol or community relations, on any server",
-      "Interest in community policing and organising community events",
-      "Ability to supervise a small team",
-      "Excellent communication and organisational skills"
-    ]
-  },
-  {
     "id": "detective-supervisor-detective-ii-iii",
     "title": "Detective Supervisor (Detective II / III)",
     "rank": "det3",
