@@ -40,19 +40,6 @@
     ]
   },
   {
-    "id": "patrol-sergeant-sergeant-i",
-    "title": "Patrol Sergeant (Sergeant I)",
-    "rank": "sgt1",
-    "unit": "Southwest Area",
-    "description": "The Patrol Sergeant provides direct supervision to assigned patrol officers. Responsibilities include supervising field activities, preparing patrol assignments, conducting roll-call briefings and training, inspecting personnel and equipment, reviewing reports and responding to incidents requiring supervisory attention. The Sergeant is responsible for ensuring that assigned personnel perform their duties in accordance with departmental policies and procedures.",
-    "requirements": [
-      "Patrol experience in law enforcement roleplay, on any server",
-      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
-      "Experience supervising others",
-      "Ability to lead roll-call training and evaluate officers"
-    ]
-  },
-  {
     "id": "field-training-officer-fto",
     "title": "Field Training Officer (FTO)",
     "rank": "po3",
