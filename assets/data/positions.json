@@ -78,19 +78,6 @@
     ]
   },
   {
-    "id": "desk-officer-police-officer-ii-iii",
-    "title": "Desk Officer (Police Officer II / III)",
-    "rank": "po3",
-    "unit": "Southwest Area",
-    "description": "The Desk Officer serves as an initial point of contact for members of the public visiting Southwest Community Police Station. Responsibilities include handling general inquiries, receiving information from members of the public, directing visitors to the appropriate station personnel and providing information regarding available police services. The Desk Officer also handles matters presented at the front desk within the scope of the assignment.",
-    "requirements": [
-      "Willingness to learn our station procedures",
-      "Professional communication and customer service skills",
-      "Ability to handle public inquiries",
-      "Strong organisational and interpersonal abilities"
-    ]
-  },
-  {
     "id": "area-adjutant",
     "title": "Area Adjutant",
     "rank": "po3",
