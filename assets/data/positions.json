@@ -26,20 +26,6 @@
     ]
   },
   {
-    "id": "watch-commander-lieutenant-i",
-    "title": "Watch Commander (Lieutenant I)",
-    "rank": "lt1",
-    "unit": "Southwest Area",
-    "description": "The Watch Commander is responsible for the supervision and management of an assigned patrol watch within Southwest Area. This position oversees patrol supervisors and personnel, ensures appropriate deployment of resources, monitors significant incidents and responds to incidents requiring command-level supervision. The Watch Commander maintains communication with the Area and Patrol Commanding Officers.",
-    "requirements": [
-      "Patrol supervisory experience in law enforcement roleplay, on any server",
-      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
-      "Strong leadership and decision-making abilities",
-      "Experience managing personnel and field operations",
-      "Approval by high command after the Hiring Board has voted"
-    ]
-  },
-  {
     "id": "field-training-officer-fto",
     "title": "Field Training Officer (FTO)",
     "rank": "po3",
