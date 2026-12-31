@@ -40,18 +40,6 @@
     ]
   },
   {
-    "id": "assistant-patrol-watch-commander-sergean",
-    "title": "Assistant Patrol Watch Commander (Sergeant II)",
-    "rank": "sgt2",
-    "unit": "Southwest Area",
-    "description": "The Assistant Patrol Watch Commander assists the Watch Commander in managing patrol operations during an assigned watch. Responsibilities include providing line supervision, monitoring Basic Car activities, coordinating patrol resources and assisting with crime-control and problem-solving initiatives. The Assistant Watch Commander performs supervisory responsibilities delegated by the Watch Commander.",
-    "requirements": [
-      "Patrol supervisory experience in law enforcement roleplay, on any server",
-      "Willingness to learn how our Basic Cars and patrol watches work",
-      "Strong organisational and communication skills"
-    ]
-  },
-  {
     "id": "patrol-sergeant-sergeant-i",
     "title": "Patrol Sergeant (Sergeant I)",
     "rank": "sgt1",
