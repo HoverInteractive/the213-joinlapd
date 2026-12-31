@@ -1,18 +1,5 @@
 [
   {
-    "id": "area-commanding-officer-captain-iii",
-    "title": "Area Commanding Officer (Captain III)",
-    "rank": "capt3",
-    "unit": "Southwest Area",
-    "description": "The Area Commanding Officer exercises overall command of Southwest Area. This position is responsible for the administration, leadership and operational effectiveness of the Area, including patrol, investigative and administrative functions. The Commanding Officer establishes area priorities, supervises senior personnel, ensures compliance with departmental policies and represents Southwest Area in departmental and community matters.",
-    "requirements": [
-      "Extensive supervisory and command experience in law enforcement roleplay, on any server",
-      "Knowledge of law enforcement policies and procedures, and the willingness to learn ours",
-      "Demonstrated leadership and administrative abilities",
-      "Approval by high command after the Hiring Board has voted"
-    ]
-  },
-  {
     "id": "patrol-commanding-officer-captain-i",
     "title": "Patrol Commanding Officer (Captain I)",
     "rank": "capt1",
