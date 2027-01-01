@@ -160,14 +160,14 @@
           <p class="signed-in"><img alt="" width="40" height="40" hidden><span>Logged in as <b></b></span><a data-login>Not you?</a></p>
           <fieldset>
             <legend>About you</legend>
-            <label class="field">Age
+            <label class="field">What is your real age?
               <input name="age" type="number" min="1" max="99" inputmode="numeric" required>
             </label>
-            <label class="field">When are you usually online?
-              <input name="availability" type="text" placeholder="e.g. weekday evenings, most weekends" required>
+            <label class="field">What days and times are you usually online, and about how many hours can you commit each week?
+              <textarea name="online" rows="3" required></textarea>
             </label>
-            <label class="field">Police roleplay experience (none is fine)
-              <textarea name="experience" rows="3" required></textarea>
+            <label class="field">What communities and departments have you been in? For each one, list your highest rank, and how long you were there.
+              <textarea name="communities" rows="5" required></textarea>
             </label>
           </fieldset>
 
@@ -176,12 +176,18 @@
             <label class="field">Officer name
               <input name="character" type="text" placeholder="First and last name" required>
             </label>
-            <label class="field">Why the LAPD?
-              <textarea name="why" rows="4" minlength="100" required></textarea>
-              <small class="count" data-count-for="why"></small>
+            <label class="field">Why do you want to join the LAPD, and what do you believe are the main responsibilities of the position you are applying for?
+              <textarea name="reason" rows="5" minlength="100" required></textarea>
+              <small class="count" data-count-for="reason"></small>
             </label>
-            <label class="field">You pull a car over. Before you reach it, the driver gets out and walks toward you. What do you do?
-              <textarea name="scenario" rows="4" required></textarea>
+            <label class="field">Where do you see yourself within the LAPD in the next 2 to 4 months, and what steps will you take to get there?
+              <textarea name="goals" rows="5" required></textarea>
+            </label>
+            <label class="field">You stop a car for running a red light. The driver gets out, walks toward you and ignores your first command to get back in the car. His hands are empty. He seems agitated that you pulled him over and is asking why you stopped him. Explain what you would do, step by step.
+              <textarea name="stop" rows="6" required></textarea>
+            </label>
+            <label class="field">You're on a scene with another officer who starts searching a person's car without a legal reason. What would you do right then, and what would you do afterward?
+              <textarea name="search" rows="5" required></textarea>
             </label>
           </fieldset>
 
